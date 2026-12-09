@@ -1,0 +1,21 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {DatabaseSync} from 'node:sqlite';
+import {createAccessControl} from '../server/access.mjs';
+test('LAN HTTPS upgrade preserves an existing loopback session without accepting its cookie on the LAN Host',async t=>{
+  const db=new DatabaseSync(':memory:');t.after(()=>db.close());
+  const old=createAccessControl(db,{setupToken:'local-migration-setup'});
+  const owner=await old.setup({username:'migration_owner',password:'synthetic-owner-password',setupToken:'local-migration-setup'},{localTrusted:true});
+  const cookie=owner.cookie.split(';')[0];
+  const request={headers:{host:'127.0.0.1:4317',cookie},socket:{remoteAddress:'127.0.0.1'},method:'GET'};
+  const upgraded=createAccessControl(db,{secureCookies:true,allowLegacyLocalSessions:true});
+  assert.equal(upgraded.session(request)?.id,owner.user.id);
+  assert.equal(upgraded.session({...request,headers:{...request.headers,host:'192.168.2.199:4319'}}),null);
+  assert.equal(upgraded.session({...request,socket:{remoteAddress:'192.168.2.20'}}),null);
+  assert.equal(createAccessControl(db,{secureCookies:true}).session(request),null);
+  const secure=await upgraded.login({username:'migration_owner',password:'synthetic-owner-password'});
+  assert.match(secure.cookie,/__Host-zhiyu_session=.*;.*Secure/);
+  const secureCookie=secure.cookie.split(';')[0];
+  assert.equal(upgraded.session({...request,headers:{host:'192.168.2.199:4319',cookie:secureCookie}})?.id,owner.user.id);
+  assert.equal(upgraded.session({...request,headers:{...request.headers,cookie:secureCookie+'; '+secureCookie+'; '+cookie}}),null);
+});

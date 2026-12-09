@@ -1,0 +1,10 @@
+# Add account authentication only through the local cpolar UI.
+# This template contains no credentials.
+client_dashboard_addr: 127.0.0.1:9200
+region: cn
+tunnels:
+  wechat-encrypted-callback:
+    addr: 127.0.0.1:4318
+    proto: http
+    region: cn
+    inspect: false

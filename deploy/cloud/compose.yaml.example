@@ -1,0 +1,45 @@
+# Optional Linux-only alternative to the ai-kefu systemd unit, not an extra copy.
+# Run host nginx with the supplied HTTPS template. Do not publish application ports.
+services:
+  backend:
+    image: ai-kefu:${AI_KEFU_RELEASE:?Set a reviewed release tag}
+    build:
+      context: ../..
+      dockerfile: deploy/cloud/Dockerfile
+    network_mode: host
+    user: "1000:1000"
+    read_only: true
+    restart: unless-stopped
+    init: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop: [ALL]
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    environment:
+      NODE_ENV: production
+      PORT: "4317"
+      SUPPORT_PUBLIC_ORIGIN: ${SUPPORT_PUBLIC_ORIGIN:?Set the public HTTPS origin}
+      SUPPORT_DATA_DIR: /var/lib/ai-kefu
+      SUPPORT_DIST_DIR: /app/dist
+      SUPPORT_SEED_DEMO: "0"
+      SUPPORT_MASTER_KEY_FILE: /run/secrets/support_master_key
+      SUPPORT_BOOTSTRAP_TOKEN_FILE: /run/secrets/support_bootstrap_token
+    volumes:
+      - type: bind
+        source: /var/lib/ai-kefu
+        target: /var/lib/ai-kefu
+      - type: bind
+        source: /etc/ai-kefu/master.key
+        target: /run/secrets/support_master_key
+        read_only: true
+      - type: bind
+        source: /etc/ai-kefu/bootstrap.token
+        target: /run/secrets/support_bootstrap_token
+        read_only: true
+    healthcheck:
+      test: ["CMD", "node", "--input-type=module", "-e", "const r=await fetch('http://127.0.0.1:4317/api/health');const b=await r.json();process.exit(r.ok&&b.ok&&b.app==='zhiyu-shop-support'?0:1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3

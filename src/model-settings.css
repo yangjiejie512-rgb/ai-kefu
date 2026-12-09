@@ -1,0 +1,23 @@
+.model-settings .panel-title h2{line-height:1.5}
+.model-active-summary{display:flex;flex-direction:column;gap:5px;padding:15px 16px;margin-bottom:21px;border:1px solid #d7e6dc;border-radius:9px;background:#f2f8f4;color:#3a5c47;min-width:0}
+.model-active-summary>span,.model-active-summary>small{font-size:12px;color:#637a69;line-height:1.6}
+.model-active-summary>strong{font-size:14px}
+.model-active-summary code,.model-pending-note code{font:inherit;overflow-wrap:anywhere}
+.model-settings .model-choice-note small{display:block;margin-top:7px;color:#69766d;font-size:12px;overflow-wrap:anywhere}
+.model-settings .model-disclosure svg{flex-shrink:0}
+.model-capability-note,.model-pending-note,.model-key-pending{font-size:12px;line-height:1.8;padding:12px 14px;background:#f5f7f8;border:1px solid #e0e7e2;border-radius:8px;color:#596e60;margin:16px 0}
+.model-pending-note,.model-key-pending{background:#fff9eb;border-color:#eadfbe;color:#7f6636}
+.model-save-hint{font-size:12px;line-height:1.8;color:#6e7a73;margin-top:12px}
+.model-settings-error{font-size:13px;color:#a33d51;line-height:1.7;margin:12px 0}
+.model-provider-statuses{display:flex;flex-direction:column;border:1px solid #e0e7e2;border-radius:8px;overflow:hidden;margin-bottom:20px}
+.model-provider-status{display:flex;align-items:center;gap:10px;padding:11px 12px;color:#63746a;background:#fafcfa;font-size:12px;min-width:0}
+.model-provider-status+.model-provider-status{border-top:1px solid #e0e7e2}
+.model-provider-status.selected{background:#eef5ef}
+.model-provider-status>strong{font-weight:500;color:#384f40}
+.model-provider-status>span{margin-left:auto;line-height:1.6;text-align:right}
+.model-provider-status>span.configured{color:#42765a}
+.model-provider-status>small{font-size:10px;white-space:nowrap;padding:2px 5px;border-radius:4px;background:#dfecdf;color:#426b4e}
+.model-clear-key{display:block;color:#9b4d52;font-size:12px;margin-top:18px;text-decoration:underline;text-underline-offset:3px;text-align:left}
+.model-settings input[type=password]{font-family:inherit}
+.model-settings .model-provider-panel .text-links{gap:12px 20px}
+@media(max-width:520px){.model-provider-status{gap:7px;flex-wrap:wrap}.model-provider-status>span{margin-left:auto}.model-provider-status>small{margin-left:0}.model-settings .provider-line{flex-wrap:wrap}.model-settings .provider-line strong{text-align:left}.model-active-summary{padding:13px}.model-save-hint{font-size:11px}}

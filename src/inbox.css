@@ -1,0 +1,42 @@
+.inbox-directory{margin-bottom:20px}
+.inbox-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.inbox-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px;text-align:left;border:1px solid var(--line);border-radius:10px;background:#fdfbff;min-width:0}
+.inbox-card:hover{background:#f4eef9;border-color:#c8b6d8}
+.inbox-card>svg{color:#9c81b5}
+.inbox-card strong{font-size:15px;overflow-wrap:anywhere}
+.inbox-card small,.inbox-card-status{font-size:11px;color:#a08dab;overflow-wrap:anywhere}
+.inbox-card>span{font-size:12px}
+.inbox-card em,.inbox-local em{font-style:normal;color:#b96c48;font-size:11px;background:#fff0e7;border-radius:5px;padding:3px 6px;margin-left:8px}
+.inbox-card-link{display:flex;align-items:center;gap:8px;color:#8865a3;margin-top:auto;padding-top:8px}
+.inbox-breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:12px;margin-bottom:20px;color:#9a85ab}
+.inbox-breadcrumbs button{text-align:left;color:#9272aa}
+.inbox-breadcrumbs strong{font-weight:500;color:#766281}
+.inbox-location{margin-bottom:20px;padding:18px 22px}
+.inbox-location-detail{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.inbox-location-detail strong{display:block;font-size:14px;overflow-wrap:anywhere}
+.inbox-location-detail small{display:block;font-size:11px;color:#a18bac;margin-top:6px}
+.inbox-empty{display:flex;flex-direction:column;align-items:center;gap:18px;padding:32px 10px;color:#9d88ad;font-size:13px}
+.inbox-local{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin-top:20px;border:1px dashed var(--line);border-radius:9px;padding:16px;font-size:12px;color:#9582a3}
+.inbox-local small{display:block;margin-top:5px;color:#aa98b7}
+.inbox-local>svg:last-child{margin-left:auto;flex-shrink:0}
+.channel-account-button{display:flex;flex-direction:column;text-align:left;width:100%;color:inherit;border-radius:7px;padding:12px;background:#faf6fd}
+.channel-account-button:hover{background:#f0e7f8}
+.inbox-shared-entry{display:flex;align-items:center;gap:15px;width:100%;text-align:left;padding:20px;margin:0 0 24px;border:1px solid #d9c8e7;border-radius:11px;background:#f5effa;color:#826293;min-width:0}
+.inbox-shared-entry:hover{background:#eee4f6;border-color:#bc9dd3}
+.inbox-shared-entry>svg{flex-shrink:0;color:#9b76b1}
+.inbox-shared-entry>span:first-of-type{flex:1;min-width:0}
+.inbox-shared-entry strong{display:block;font-size:15px;color:#745084}
+.inbox-shared-entry small{display:block;font-size:11px;line-height:1.8;color:#9b82ac;margin-top:4px;overflow-wrap:anywhere}
+.inbox-shared-entry em,.inbox-shared-summary em{font-style:normal;color:#b67b40;font-size:11px;line-height:1.6;padding:4px 8px;background:#fff4e6;border-radius:6px;white-space:nowrap}
+.inbox-shared-action{display:flex;align-items:center;gap:5px;font-size:12px;flex-shrink:0}
+.inbox-shared-heading{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.inbox-shared-heading>div{display:flex;align-items:center;gap:12px;min-width:0}
+.inbox-shared-heading svg{color:#9d7ab5;flex-shrink:0}
+.inbox-shared-heading strong{display:block;font-size:16px;color:#775687}
+.inbox-shared-heading small{display:block;font-size:12px;line-height:1.7;color:#9f84b0;margin-top:5px}
+.inbox-shared-heading>.button{font-size:12px;flex-shrink:0}
+.inbox-shared-summary{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:17px 0 0;color:#9274a4;font-size:12px}
+.inbox-shared-summary>span+span{border-left:1px solid #e0d4e9;padding-left:12px}
+.inbox-sharing-note{font-size:11px;line-height:1.85;color:#a18bae;margin:12px 0 0}
+@media(max-width:720px){.inbox-shared-entry{gap:10px;padding:15px;flex-wrap:wrap}.inbox-shared-action{width:100%;justify-content:flex-end}.inbox-shared-heading{align-items:flex-start;flex-direction:column}.inbox-shared-heading>.button{align-self:flex-end}.inbox-shared-entry>span:first-of-type{min-width:160px}}
+@media(max-width:720px){.inbox-grid{grid-template-columns:1fr}.inbox-directory .panel-title{flex-wrap:wrap;align-items:flex-start}.inbox-location-detail{align-items:flex-start;flex-direction:column}.inbox-local{flex-wrap:wrap}}

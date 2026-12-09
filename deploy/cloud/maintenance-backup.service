@@ -1,0 +1,21 @@
+[Unit]
+Description=Verified encrypted off-server AI support backup
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+UMask=0077
+ExecStart=/usr/bin/python3 /opt/ai-kefu/current/deploy/cloud/maintenance-runner.py --mode backup
+TimeoutStartSec=45min
+TimeoutStopSec=150
+KillMode=control-group
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+# The SQLite source is opened read-only as ai-kefu; its WAL/SHM coordination
+# files may still require owner access in the existing data directory.
+ReadWritePaths=/var/lib/ai-kefu /var/lib/ai-kefu-maintenance /var/backups/ai-kefu-maintenance

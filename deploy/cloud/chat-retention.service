@@ -1,0 +1,18 @@
+[Unit]
+Description=Check disk use and remove eligible expired chat only at 80 percent
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+UMask=0077
+ExecStart=/usr/bin/python3 /opt/ai-kefu/current/deploy/cloud/chat-retention-runner.py --mode apply
+TimeoutStartSec=5min
+TimeoutStopSec=150
+KillMode=control-group
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/ai-kefu /var/lib/ai-kefu-maintenance

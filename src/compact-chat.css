@@ -1,0 +1,32 @@
+/* A message takes only the space it needs; wide screens do not stretch text. */
+.chat-workspace-shell .chat-message{display:flex;flex-direction:column;align-items:flex-start;width:fit-content;max-width:76%;max-width:min(76%,620px);margin:0 auto 15px 0;min-width:0}
+.chat-workspace-shell .chat-message.assistant{align-items:flex-end;margin-left:auto;margin-right:0}
+.chat-workspace-shell .message-author{max-width:100%;min-height:22px;gap:7px;margin-bottom:4px;flex-wrap:wrap}
+.chat-workspace-shell .message-author strong{overflow-wrap:anywhere}
+.chat-workspace-shell .message-bubble{width:fit-content;max-width:100%;min-width:0;padding:8px 12px;line-height:1.65;border-radius:6px;box-sizing:border-box}
+.chat-workspace-shell .assistant .message-bubble{border-radius:6px}
+.chat-workspace-shell .message-meta{justify-content:flex-end;margin-top:4px;gap:5px 9px}
+.chat-workspace-shell .chat-message-actions{gap:9px;margin-top:4px}
+.chat-workspace-shell .system-message{margin:8px auto 12px;max-width:80%;text-align:center;line-height:1.6}
+.chat-workspace-shell .chat-log{padding-top:20px;padding-bottom:14px}
+.chat-workspace-shell .chat-composer{padding:8px 14px 10px}
+.chat-workspace-shell .composer-status{margin-bottom:5px}
+.chat-workspace-shell .chat-composer textarea,.chat-workspace-shell.expanded .chat-composer textarea{min-height:60px;max-height:160px;height:66px;padding:7px 10px;line-height:1.6;margin-top:6px;resize:vertical}
+.chat-workspace-shell .composer-footer{margin-top:6px;gap:6px 12px;align-items:center}
+.chat-workspace-shell .composer-footer>.button{min-height:32px;padding:5px 14px}
+.chat-workspace-shell .composer-shortcut{display:inline;margin-left:8px;margin-top:0}
+.chat-workspace-shell .composer-tool-buttons{gap:4px 6px}
+.chat-workspace-shell .composer-tool-buttons>button,.chat-workspace-shell .voice-composer>button{min-height:30px;padding:4px 7px}
+.chat-workspace-shell .composer-tool-buttons>.voice-composer{margin:0}
+.chat-workspace-shell .composer-tool-buttons>.voice-composer:has(.voice-panel){flex-basis:100%;order:2}
+.chat-workspace-shell .composer-media-channel-note{display:none}
+.chat-workspace-shell .conversation-automation{padding:5px 0;margin-bottom:5px}
+.chat-workspace-shell .composer-owner-note{padding:6px 9px;margin-bottom:6px}
+.chat-workspace-shell .conversation-read-state{padding:6px 0;margin-top:7px;gap:5px 10px;border:0;border-top:1px solid #e1e7e4;border-radius:0;align-items:center}
+.chat-workspace-shell .conversation-read-state>div:first-child{align-items:center;gap:5px}
+.chat-workspace-shell .conversation-read-state>div:first-child>span{display:flex;align-items:center;flex-wrap:wrap;gap:3px 8px}
+.chat-workspace-shell .conversation-read-state small{margin-top:0;line-height:1.5}
+.chat-workspace-shell .conversation-read-state .read-state-note{display:none}
+.chat-workspace-shell.expanded .chat-composer{padding-top:7px;max-height:36vh}
+@media(max-width:760px){.chat-workspace-shell .chat-message{max-width:87%;max-width:min(87%,620px)}.chat-workspace-shell .message-bubble{padding:8px 10px}.chat-workspace-shell .chat-composer{padding:8px 10px}.chat-workspace-shell .composer-footer>small{line-height:1.4}.chat-workspace-shell .composer-shortcut{display:none}}
+@media(max-width:600px){.chat-workspace-shell .chat-message{max-width:94%}.chat-workspace-shell .chat-composer textarea,.chat-workspace-shell.expanded .chat-composer textarea{height:60px;min-height:56px}.chat-workspace-shell .composer-tool-buttons small{width:auto;flex-basis:100%;line-height:1.4}}

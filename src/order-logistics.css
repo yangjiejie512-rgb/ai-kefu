@@ -1,0 +1,105 @@
+.order-logistics-panel{display:grid;align-content:start;gap:20px;max-width:100%;min-width:0;box-sizing:border-box;padding:24px;border:1px solid #dfe7e2;border-radius:14px;background:#fff;color:#344c42;font-size:14px;line-height:1.65}
+.order-logistics-panel *{box-sizing:border-box}
+.logistics-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.logistics-heading h2{display:flex;gap:9px;align-items:center;margin:0;font-size:20px;font-weight:650;color:#263f34}
+.logistics-heading p{margin:5px 0 0;font-size:13px;color:#7a8a80}
+.logistics-heading-actions{display:flex;gap:7px;flex-shrink:0}
+.logistics-heading-actions .button{padding:8px 10px;min-height:36px}
+.logistics-heading-actions .logistics-close{padding:8px}
+.logistics-note{display:flex;align-items:flex-start;gap:8px;margin:0;padding:11px 13px;border:1px solid #e4ece6;border-radius:8px;background:#f7f9f7;color:#708276;font-size:12px}
+.logistics-note svg,.logistics-alert svg,.logistics-warnings>svg{flex-shrink:0;margin-top:3px}
+.logistics-alert{display:flex;align-items:flex-start;gap:8px;margin:0;padding:13px;border:1px solid #efd7c9;border-radius:8px;background:#fff6f0;color:#995f3d;font-size:13px;overflow-wrap:anywhere;white-space:pre-wrap}
+.logistics-progress,.logistics-feedback{display:flex;align-items:center;gap:8px;margin:0;font-size:13px;color:#557963}
+.logistics-feedback.failed{color:#995f3d}
+.logistics-section{padding:18px;border:1px solid #e0e8e2;border-radius:10px;min-width:0}
+.logistics-section h3,.logistics-package-section h3{margin:0 0 14px;font-size:15px;font-weight:650;color:#334d3f}
+.logistics-muted{font-size:13px;color:#7e8c82;margin:0 0 14px}
+.logistics-order-list{display:grid;gap:7px;max-height:220px;overflow:auto;margin:0 0 15px;overscroll-behavior:contain}
+.logistics-order-list>button{display:flex;gap:10px;align-items:center;width:100%;padding:11px 12px;background:#fff;border:1px solid #e2e9e3;border-radius:8px;color:#506b5b;text-align:left;cursor:pointer;min-width:0}
+.logistics-order-list>button>span{display:grid;gap:2px;flex:1;min-width:0;overflow-wrap:anywhere}
+.logistics-order-list strong{font-size:13px;font-weight:600}
+.logistics-order-list small{font-size:11px;color:#849187}
+.logistics-order-list svg{flex-shrink:0}
+.logistics-order-list>button:hover:not(:disabled),.logistics-order-list>button.selected{border-color:#acc8b5;background:#f2f8f3}
+.logistics-lookup{display:flex;gap:9px;align-items:flex-end}
+.logistics-lookup .field{min-width:0;flex:1;margin:0}
+.logistics-lookup .field>span{font-size:12px}
+.logistics-lookup .field input{width:100%;min-width:0;font-size:14px;min-height:40px}
+.logistics-lookup>.button{min-height:40px;flex-shrink:0;white-space:nowrap}
+.logistics-summary{padding:19px 20px;border:1px solid #e0e8e2;border-radius:10px;background:#f5f8f5;min-width:0}
+.logistics-summary.positive{background:#edf6ef;border-color:#d5e5d9}
+.logistics-summary.partial{background:#faf5e9;border-color:#eee1c6}
+.logistics-summary.neutral{background:#f4f6f5;border-color:#e3e8e5}
+.logistics-summary-label{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;margin-bottom:9px}
+.logistics-summary-label>span{font-size:12px;color:#7a897e}
+.logistics-summary-label>strong{font-size:23px;line-height:1.4;font-weight:650;color:#355b43}
+.logistics-summary.partial .logistics-summary-label>strong{color:#876c38}
+.logistics-summary.neutral .logistics-summary-label>strong{color:#596e60}
+.logistics-order-id{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap;font-size:13px;overflow-wrap:anywhere}
+.logistics-summary p{margin:9px 0 0;font-size:13px}
+.logistics-summary>small{display:block;margin-top:11px;font-size:12px;line-height:1.8;color:#748577}
+.logistics-copy{display:inline-flex;align-items:center;gap:4px;padding:1px 2px;background:none;border:0;color:#567e63;font-size:12px;cursor:pointer;flex-shrink:0}
+.logistics-copy:hover{color:#244e33;text-decoration:underline}
+.logistics-copy:focus-visible{outline:2px solid #609c76;outline-offset:3px;border-radius:2px}
+.logistics-section-title{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+.logistics-section-title h3{margin:0}
+.logistics-badge{display:inline-flex;align-items:center;gap:4px;font-size:11px;line-height:1.6;color:#657c6c;background:#f1f6f2;border:1px solid #e0e9e2;border-radius:5px;padding:3px 7px;max-width:100%;overflow-wrap:anywhere}
+.logistics-times{display:grid;grid-template-columns:1fr 1fr;gap:13px 22px;margin:0}
+.logistics-times>div{min-width:0}
+.logistics-times dt{font-size:12px;color:#829087;margin:0 0 3px}
+.logistics-times dd{font-size:13px;color:#4d6657;margin:0;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.logistics-products-heading{margin:20px 0 9px;padding-top:16px;border-top:1px solid #e8ede8;font-size:12px;color:#7e8f83}
+.logistics-products{list-style:none;margin:0;padding:0;display:grid;gap:11px}
+.logistics-products li{display:flex;align-items:flex-start;gap:14px;justify-content:space-between;min-width:0;padding:0 0 11px;border-bottom:1px solid #edf1ed}
+.logistics-products li:last-child{padding-bottom:0;border-bottom:0}
+.logistics-products li>div{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.logistics-products strong{font-size:13px;font-weight:550;color:#435e4d;line-height:1.8}
+.logistics-products small{font-size:11px;color:#819087}
+.logistics-quantity{flex-shrink:0;font-size:13px;color:#5c7866;font-variant-numeric:tabular-nums}
+.logistics-related-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:17px}
+.logistics-related-actions .button{font-size:12px;padding:7px 10px}
+.logistics-warnings{display:flex;align-items:flex-start;gap:8px;padding:12px 14px;border:1px solid #eadfc7;border-radius:8px;background:#fffbf2;color:#8a7044;font-size:12px}
+.logistics-warnings ul{margin:0;padding-left:16px;display:grid;gap:5px;min-width:0;overflow-wrap:anywhere}
+.logistics-package-section{min-width:0}
+.logistics-package-section>.logistics-section-title{margin-bottom:12px}
+.logistics-parcel{border:1px solid #dfe8e1;border-radius:10px;padding:18px;min-width:0;background:#fff;margin-top:12px}
+.logistics-parcel-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:15px}
+.logistics-parcel-heading>div{min-width:0}
+.logistics-parcel-heading>div>span{display:block;font-size:11px;color:#8b998e}
+.logistics-parcel-heading h4{margin:3px 0 0;font-size:16px;color:#36513f;font-weight:600;overflow-wrap:anywhere}
+.logistics-parcel-heading>.logistics-badge{flex-shrink:0;max-width:50%}
+.logistics-waybill{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:15px;font-size:13px;min-width:0}
+.logistics-waybill>span{font-size:12px;color:#829087;flex-shrink:0}
+.logistics-waybill strong{font-size:14px;font-weight:550;color:#425e4e;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;min-width:0;max-width:100%;user-select:text}
+.logistics-parcel .parcel-times{padding:12px 14px;border-radius:7px;background:#f6f8f6;gap:12px}
+.logistics-parcel-products{margin-top:15px;font-size:12px}
+.logistics-parcel-products summary{cursor:pointer;color:#728779;line-height:1.8}
+.logistics-parcel-products[open] summary{margin-bottom:10px}
+.logistics-products.compact{padding:11px;background:#fafbfa;border:1px solid #e9eee9;border-radius:7px}
+.logistics-trace-source{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:19px 0 10px;padding-top:15px;border-top:1px solid #e8ede8}
+.logistics-trace-source>span{font-size:12px;color:#6e8775}
+.logistics-trace-source>small{font-size:11px;color:#8a978e}
+.logistics-trace-note{font-size:12px;line-height:1.8;color:#859187;margin:0 0 16px;overflow-wrap:anywhere;white-space:pre-wrap}
+.logistics-trace-empty{padding:12px;margin:0;border:1px dashed #e0e7df;border-radius:7px;background:#fafbf9;color:#8b968a;font-size:12px}
+.logistics-timeline{list-style:none;padding:0 0 0 8px;margin:18px 0 0}
+.logistics-timeline>li{position:relative;padding:0 0 23px 22px;border-left:1px solid #dce6de;min-width:0}
+.logistics-timeline>li:last-child{padding-bottom:1px;border-left-color:transparent}
+.logistics-timeline>li:before{content:'';position:absolute;left:-4px;top:6px;width:7px;height:7px;background:#c9d7cc;border-radius:50%;box-shadow:0 0 0 4px #fff}
+.logistics-timeline>li.latest:before{background:#659674;box-shadow:0 0 0 4px #eef5ef}
+.logistics-node-heading{display:flex;justify-content:space-between;gap:9px;flex-wrap:wrap;align-items:baseline}
+.logistics-node-heading strong{font-size:13px;font-weight:550;color:#7b8c80}
+.logistics-timeline>.latest .logistics-node-heading strong{color:#396445;font-weight:600}
+.logistics-node-heading time{font-size:11px;color:#8d9a90;font-variant-numeric:tabular-nums}
+.logistics-timeline p{font-size:13px;color:#7f8e82;line-height:1.9;white-space:pre-wrap;overflow-wrap:anywhere;margin:5px 0 0}
+.logistics-timeline>.latest p{color:#4c6d55}
+.logistics-empty,.logistics-start-hint{display:grid;justify-items:center;text-align:center;gap:8px;border:1px dashed #e1e8e0;border-radius:10px;padding:27px 18px;color:#8b9b8e;background:#fafcf9}
+.logistics-empty strong{font-size:14px;font-weight:550;color:#6e8676}
+.logistics-empty p,.logistics-start-hint p{font-size:13px;margin:0;color:#7d9081}
+.logistics-start-hint span{font-size:12px;color:#96a297}
+.logistics-checked-at{margin:0;font-size:11px;color:#8b998f;line-height:1.8}
+.logistics-footer{display:flex;justify-content:space-between;align-items:flex-start;gap:15px;border-top:1px solid #e8ede8;padding-top:15px;font-size:11px;line-height:1.8;color:#8a998e}
+.logistics-footer a{display:inline-flex;align-items:center;gap:5px;color:#67856f;flex-shrink:0;text-decoration:underline}
+.order-logistics-panel button:disabled{cursor:default;opacity:.55}
+.chat-aftersales-drawer .order-logistics-panel{min-height:calc(100vh - 32px)}
+@media(max-width:650px){.order-logistics-panel{padding:16px;gap:16px}.logistics-heading{gap:9px}.logistics-heading h2{font-size:18px}.logistics-heading p{font-size:12px}.logistics-heading-actions .button>span{display:none}.logistics-section,.logistics-parcel{padding:13px}.logistics-times{gap:13px 12px}.logistics-lookup{flex-direction:column;align-items:stretch}.logistics-lookup>.button{align-self:flex-end}.logistics-summary{padding:16px}.logistics-summary-label>strong{font-size:21px}.logistics-footer{flex-direction:column;gap:8px}.logistics-parcel-heading{gap:10px}.logistics-parcel-heading h4{font-size:15px}.chat-aftersales-drawer .order-logistics-panel{min-height:calc(100vh - 12px)}}
+@media(max-width:380px){.logistics-times{grid-template-columns:1fr}.logistics-parcel .parcel-times{grid-template-columns:1fr}.logistics-summary-label{gap:6px}.logistics-heading-actions{gap:4px}}

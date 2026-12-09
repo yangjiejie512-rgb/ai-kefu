@@ -1,0 +1,36 @@
+.composer-tool-panel.product-catalog-panel{width:620px;max-width:calc(100vw - 36px)}
+.product-catalog-panel>header strong{font-size:14px;color:#785990}
+.product-catalog-picker{padding:8px 4px}
+.product-catalog-picker>p{margin:5px 0 12px;line-height:1.8;color:#8a789b}
+.product-catalog-status{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.product-catalog-status>span{font-size:12px;color:#77578e;line-height:1.8}
+.product-catalog-picker .product-catalog-status button,.product-catalog-error button{white-space:nowrap;flex-shrink:0;padding:7px 10px}
+.product-catalog-search{width:100%;box-sizing:border-box;margin-bottom:7px}
+.product-catalog-note{display:block;color:#9b89aa;font-size:11px;line-height:1.8;margin:4px 0 10px}
+.product-picker-list.product-catalog-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;max-height:360px;overflow:auto;overscroll-behavior:contain;padding:1px 5px 1px 1px}
+.product-picker .product-catalog-card{display:flex;flex-direction:column;gap:0;padding:0;text-align:left;border:1px solid #e8e0ee;background:#fcfafe;border-radius:9px;width:100%;min-width:0;overflow:hidden}
+.product-picker .product-catalog-card:hover{border-color:#b89dce;background:#f5eefb}
+.product-picker-list.product-catalog-list .product-catalog-card .product-catalog-select{display:flex!important;align-items:flex-start;gap:10px!important;padding:9px!important;text-align:left;background:transparent!important;border:0!important;border-radius:0;width:100%;min-width:0;flex:1;cursor:pointer}
+.product-picker-list.product-catalog-list .product-catalog-card .product-catalog-view{display:flex!important;align-items:center;justify-content:center;padding:7px 10px!important;gap:0!important;border:0!important;border-top:1px solid #dbe7de!important;border-radius:0;background:#eef5ef!important;width:100%;font-size:12px;cursor:pointer}
+.product-picker-list.product-catalog-list .product-catalog-card .product-catalog-view:hover{background:#e3eee5!important}
+.product-picker-list.product-catalog-list .product-catalog-card button:disabled{cursor:default;opacity:.55}
+.product-catalog-card .product-catalog-description{display:flex;flex-direction:column;gap:6px;min-width:0}
+.product-catalog-card .product-catalog-description strong{font-size:12px;font-weight:500;line-height:1.65;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}
+.product-catalog-card .product-catalog-description small{display:block;font-size:10px;line-height:1.6;color:#a18aaf;overflow-wrap:anywhere}
+.product-catalog-sku{color:#805e98;font-size:11px;line-height:1.5}
+.product-thumbnail{width:76px;height:92px;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:#f0eaf5;border-radius:6px;overflow:hidden;color:#ad9ab9}
+.product-thumbnail img{display:block;width:100%;height:100%;object-fit:cover}
+.product-thumbnail>span{font-size:10px;line-height:1.8;padding:8px;text-align:center}
+.product-catalog-error{padding:9px 11px;background:#fff7ee;border-radius:8px;margin:8px 0;color:#a77e4a;font-size:11px}
+.product-catalog-error p{margin:0 0 6px;line-height:1.8}
+.product-catalog-id{margin-top:12px;border-top:1px solid #eee6f3;padding-top:10px}
+.product-catalog-id summary{color:#9477aa;cursor:pointer;font-size:11px}
+.product-catalog-id .link-insert{margin-top:8px}
+.product-catalog-empty{padding:18px;color:#9f8caf;text-align:center}
+.training-editor .composer-tool-panel.product-catalog-panel{width:auto;max-width:100%}
+@media(max-width:650px){.product-picker-list.product-catalog-list{grid-template-columns:minmax(0,1fr);max-height:300px}.product-catalog-status{align-items:flex-start}.product-thumbnail{width:65px;height:80px}}
+.product-catalog-search-label{display:grid;gap:7px;padding-bottom:4px}.product-catalog-search-label>strong{font-size:13px;color:var(--text,#284338)}
+.product-catalog-picker>.product-catalog-instructions{font-size:11px;line-height:1.7;margin:0 0 10px;color:var(--muted,#677b70)}
+.product-catalog-selecting{font-size:11px;color:var(--accent,#267759)}
+.product-catalog-selection-note{padding:8px 10px;background:#edf6f0;border-radius:6px;color:#396c51!important}
+.product-picker .product-catalog-card button:focus-visible{outline:2px solid var(--accent,#267759);outline-offset:-3px}

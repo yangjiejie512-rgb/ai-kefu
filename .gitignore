@@ -1,0 +1,32 @@
+# Dependencies and build output
+node_modules/
+dist/
+coverage/
+.vite/
+__pycache__/
+*.pyc
+
+# Local configuration and state
+.env
+.env.*
+!.env.example
+data/
+logs/
+backups/
+*.log
+*.sqlite*
+*.db
+*.db-shm
+*.db-wal
+
+# Credentials and certificates
+*.dpapi.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# OS files
+.DS_Store
+Thumbs.db
+

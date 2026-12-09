@@ -1,0 +1,1373 @@
+{
+  "description": "Original WeChat built-in emoji artwork. Tencent retains rights to images; mapping/code licenses do not grant artwork rights.",
+  "indexSource": "https://koishi.js.org/QFace/assets/wechat_emoji/_index.json",
+  "fetchedAt": "2026-12-07",
+  "mappingSources": {
+    "webwxJavaScript": "https://res.wx.qq.com/t/wx_fed/webwx/res/static/js/index_70e6309.js",
+    "webwxCss": "https://res.wx.qq.com/t/wx_fed/webwx/res/static/css/348e70a9ff026f54dabd8c3fcdae9d57.css",
+    "officialLegacyData": "https://raw.githubusercontent.com/wechat-miniprogram/miniprogram-component-plus/bd4e498e9016f456e7d7277ae0fa209f98240ed6/src/emoji/emoji_data.ts",
+    "officialSpriteCoordinates": "https://raw.githubusercontent.com/wechat-miniprogram/miniprogram-component-plus/bd4e498e9016f456e7d7277ae0fa209f98240ed6/src/emoji/emoji_positon.less",
+    "qfaceIndex": "https://koishi.js.org/QFace/assets/wechat_emoji/_index.json"
+  },
+  "mappingNotes": [
+    "Artwork copyright Tencent; code licensing does not confer artwork license.",
+    "Do not use QQNT IDs or QQ emoji index for WeChat.",
+    "QFace [Salute] means [抱拳], not [敬礼].",
+    "QFace [Blush] means [囧], while [脸红] is [Flushed].",
+    "Classic WebWX map contains known historical language inconsistencies, e.g. traditional 愛你 is index 88 while simplified 爱你 is 87; preserve app tested token meanings instead of blindly replacing all aliases.",
+    "The official old component maps 9 and 50 legacy codes with double quote; accept both existing single quote legacy and documented double quote versions.",
+    "PNG URLs and sprite coordinates are verified; unknown shortcodes should remain literal text rather than guessed emoji."
+  ],
+  "files": [
+    {
+      "index": 0,
+      "file": "000.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/0.png",
+      "sha256": "1ec7a3442b51b14c8fa2e36bfe4b90db864e6b86d1d094672b1d7fa9113858a5",
+      "bytes": 5790,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 1,
+      "file": "001.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/1.png",
+      "sha256": "0279218be33b931c9e7200b7c43c19ccff3ec0621406151525cc14b8c89464a1",
+      "bytes": 5195,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 2,
+      "file": "002.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/2.png",
+      "sha256": "e92bb91aa5a7d8cd87d1374495839816f89e015a6773091560e90c404c69c30c",
+      "bytes": 5401,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 3,
+      "file": "003.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/3.png",
+      "sha256": "8d849292356891ef376d184db64c72d423538c505fc154313f52aa7de831572a",
+      "bytes": 5829,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 4,
+      "file": "004.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/4.png",
+      "sha256": "72060784588be3bf232b95b4724dbafea4883b4e13b904354d41430430c08161",
+      "bytes": 5783,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 5,
+      "file": "005.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/5.png",
+      "sha256": "f52e5f23e990860a0b7f4c4beef6ffe65f69888608ca8b77d8cbf32e7558fcfe",
+      "bytes": 4738,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 6,
+      "file": "006.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/6.png",
+      "sha256": "414541cc479e2208f656bc7ad6e458a862abb05039a11e5b93d4858fc111ecc1",
+      "bytes": 5561,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 7,
+      "file": "007.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/7.png",
+      "sha256": "4b6c78a681b6159d553a635f680ca081553eeca636455fca0ccea9f8b143b16b",
+      "bytes": 5683,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 8,
+      "file": "008.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/8.png",
+      "sha256": "75e642194eb577159cbb5d133d2ac0069854b167bc6f5f0565cdcbe849ac9b40",
+      "bytes": 5213,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 9,
+      "file": "009.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/9.png",
+      "sha256": "2cd2fee378ecc413084e9dfaf1a95459444c0a49705ade32a94792ba2496980d",
+      "bytes": 5532,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 10,
+      "file": "010.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/10.png",
+      "sha256": "70cfea1c5b2a350c6b0ac7111b4dd3531624aa9bb9e04e379e4f790b334eda9d",
+      "bytes": 4920,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 11,
+      "file": "011.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/11.png",
+      "sha256": "b88ce0218303ef74c77aceb21900dbf9ab91eea3a9c180e95316720550a31abc",
+      "bytes": 5123,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 12,
+      "file": "012.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/12.png",
+      "sha256": "f336354158cf9faa410bf86a5562957b2ac78a57cea040c921945507ba2f7a92",
+      "bytes": 5042,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 13,
+      "file": "013.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/13.png",
+      "sha256": "3cd1fb7c25abda4049ea8a2a7a8d79f23f22884af8713a55d0a5a6e691aeae88",
+      "bytes": 6278,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 14,
+      "file": "014.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/14.png",
+      "sha256": "c9eb5e15fdd728c3c540909c9190d28dcdd7d1e69cef36a4f9553a2959d8719d",
+      "bytes": 5354,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 15,
+      "file": "015.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/15.png",
+      "sha256": "5d872489930b3e252fd1c2882e37792945d0458545336ec3f02070ac391cd228",
+      "bytes": 5022,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 16,
+      "file": "016.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/16.png",
+      "sha256": "3c52bb741d79c810b735edadd520331cab89e55d325291e620334364ba064682",
+      "bytes": 1789,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 17,
+      "file": "017.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/17.png",
+      "sha256": "59ee65517d65aac8cd908a8d59a15d7e24092f50c604e58b97a255611c572729",
+      "bytes": 5244,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 18,
+      "file": "018.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/18.png",
+      "sha256": "d1646df851a81c66ff84fc59a7062f78028c151bebe3697e76cae5702bb59edf",
+      "bytes": 6316,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 19,
+      "file": "019.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/19.png",
+      "sha256": "51bb226f10a04e4a5910fad4a81a52bc448496ec7db77fac4b978109b0a6f675",
+      "bytes": 5813,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 20,
+      "file": "020.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/20.png",
+      "sha256": "59941b0b03a4f31cd00a90a4b2b633791c56208aecaee8740c42061d9bd78a03",
+      "bytes": 6236,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 21,
+      "file": "021.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/21.png",
+      "sha256": "47582f99c943314a8b2cc44880df9b9cd29b834556394a3d87bf5b9fd9078d72",
+      "bytes": 5163,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 22,
+      "file": "022.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/22.png",
+      "sha256": "ca4922346922ad0c118e0c99d99eeca014e5684a320077617d8a1fd12c1d6f1f",
+      "bytes": 5820,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 23,
+      "file": "023.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/23.png",
+      "sha256": "651b4c79c4bb451be31503cd8906283a43a6e43a96fbfde09d45ec650f93173b",
+      "bytes": 5858,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 24,
+      "file": "024.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/24.png",
+      "sha256": "b2ae869b136cf25df94f91595815425784dec358bf593b8585da5e0f781abf8b",
+      "bytes": 1813,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 25,
+      "file": "025.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/25.png",
+      "sha256": "4556c7dbe10076ac853f049392922a25dc4f73aded1b37126b78e7af53a1bc81",
+      "bytes": 4831,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 26,
+      "file": "026.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/26.png",
+      "sha256": "ed5cfeabc0fa64ac66d420c2956f375460df925c026039c24cf9523fbe09167d",
+      "bytes": 5325,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 27,
+      "file": "027.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/27.png",
+      "sha256": "2e7fd5ff1c3f92a33dda7ec96092579eab4a19409ae41f6ac7b6b4031bd58b26",
+      "bytes": 1812,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 28,
+      "file": "028.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/28.png",
+      "sha256": "6d317a05c7a73076ee61801c2a31b3842e82128ece5706f6039885ca5109945c",
+      "bytes": 6018,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 29,
+      "file": "029.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/29.png",
+      "sha256": "cef2825395dddbaf39005992142f42b3bf621b0f3a3fd782a5e0e963bdd575e0",
+      "bytes": 5057,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 30,
+      "file": "030.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/30.png",
+      "sha256": "1c6f988183e8a46503e535a3c5275fdd9ec468013fce2ace372b3d8cad207520",
+      "bytes": 1848,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 31,
+      "file": "031.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/31.png",
+      "sha256": "a26d48fa2b0c7740a36052cc89fffb208adf962a0b37df24ef89624bba11a5a8",
+      "bytes": 6251,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 32,
+      "file": "032.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/32.png",
+      "sha256": "aaa0926900bcf9ebc2412a622bf0ec262796d408da6fb3e78067a81d47757e85",
+      "bytes": 6362,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 33,
+      "file": "033.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/33.png",
+      "sha256": "40e8213d8337b0f47f3f65daf1d43d047fa59fffbc5011efc1fa3b5d20ad5638",
+      "bytes": 5403,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 34,
+      "file": "034.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/34.png",
+      "sha256": "44e3541a3ca6d80bbb6908b59f8a984d96ae42666b9156199c01a8f8c9c85476",
+      "bytes": 6589,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 35,
+      "file": "035.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/35.png",
+      "sha256": "56d5091a82565f0b595ecfc80a7b6f43d6d1590af5ad31d528968fae996d5a00",
+      "bytes": 1830,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 36,
+      "file": "036.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/36.png",
+      "sha256": "1a3910a698566777881b79716dfabaefcefa01de6d9d2e65c8e6cf7239ba0554",
+      "bytes": 5136,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 37,
+      "file": "037.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/37.png",
+      "sha256": "3c9202dc163826faba1af70940ed6b22918ced9c7281db165af48b7bfff4c180",
+      "bytes": 6050,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 38,
+      "file": "038.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/38.png",
+      "sha256": "c90ced0877912dd711c1dea6d068b3141d3c7e94955852d0faab6e06a1ba8fa0",
+      "bytes": 31714,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 39,
+      "file": "039.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/39.png",
+      "sha256": "db23652c7ec3d06e4ac3aaf0a6a36388553d9668bce53fb401429c937981273b",
+      "bytes": 5285,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 40,
+      "file": "040.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/40.png",
+      "sha256": "b46fa89375e9733168c12d122d6d4d10c97aa1a5988a07e2a1d602ffa3571a9d",
+      "bytes": 5603,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 41,
+      "file": "041.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/41.png",
+      "sha256": "64bc80330ff881ea7e50d6342fd486ebdf97eb85a4ff6cc048acc1514df7aa24",
+      "bytes": 5385,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 42,
+      "file": "042.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/42.png",
+      "sha256": "2a84e4c7509905d9110251f026bbec77d4c7f42d5aee953f0324dc80cdfe724e",
+      "bytes": 6203,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 43,
+      "file": "043.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/43.png",
+      "sha256": "36a24f76e2f079ababdf9be635dd8d0223b914153ebe80a2c6e45e6dc8017d11",
+      "bytes": 1827,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 44,
+      "file": "044.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/44.png",
+      "sha256": "4998b91ff5bbeeb45eca82c3bce02fc1127a599d5975e6386ad8dbd394b915c7",
+      "bytes": 5427,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 45,
+      "file": "045.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/45.png",
+      "sha256": "5d110332a6c44c3df2e7ee5a4e2d638aaabb83ef80aa4acc029ca724f793bb01",
+      "bytes": 1668,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 46,
+      "file": "046.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/46.png",
+      "sha256": "27d8126d2d08053ff9a01c9891c95ab7b56419f8db7a750ea7552b2e10075114",
+      "bytes": 4963,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 47,
+      "file": "047.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/47.png",
+      "sha256": "bb3cc3a687d9e08e4e5ee97ca6fc1a1f023fb19c72cd5cabc701eae9508c3ac0",
+      "bytes": 1716,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 48,
+      "file": "048.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/48.png",
+      "sha256": "7e22890ddccf933871ffcad4986d6b4e4703afe2156db8fe54114b3e43603f10",
+      "bytes": 6545,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 49,
+      "file": "049.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/49.png",
+      "sha256": "a5caf83adeaf65c85e8a22e95b65e8bc927106b7faa4ad71edf7eb1b4c2710d6",
+      "bytes": 6177,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 50,
+      "file": "050.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/50.png",
+      "sha256": "62b1b67ccafb4033787d48dcc363eb9be8caf116d23304fba488a9941e5ab70f",
+      "bytes": 5960,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 51,
+      "file": "051.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/51.png",
+      "sha256": "3697222b81f84b9e774f9ddf311da90a8f8e40354e1b0491ff6c526ca27a480c",
+      "bytes": 5985,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 52,
+      "file": "052.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/52.png",
+      "sha256": "dfa6bbdfcc278e2349a3f3f62d18f8929f9c35d181cd9c4cea77cc8f6a8b2383",
+      "bytes": 5458,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 53,
+      "file": "053.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/53.png",
+      "sha256": "ff72611438c52d987904f88543afe82be554b25353731307a0b2ecfcb7c48597",
+      "bytes": 1784,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 54,
+      "file": "054.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/54.png",
+      "sha256": "634845ad45fb9e76ed35790724a6461365a569a2721fdc5c17a80ea80bc7aa1d",
+      "bytes": 6229,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 55,
+      "file": "055.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/55.png",
+      "sha256": "34448d22a85e8ee6cc10e6e2ab78bde3088fc63a7350d3512b5a6e4bc9864407",
+      "bytes": 3367,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 56,
+      "file": "056.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/56.png",
+      "sha256": "c2b688a145c6053082dde82e6a40b748b1def74e0387325c077efc14ca427070",
+      "bytes": 1668,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 57,
+      "file": "057.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/57.png",
+      "sha256": "2d02250866877068cc8eee0eb922c7465fdc2bd9596b603d45c475a6ddd3e737",
+      "bytes": 6281,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 58,
+      "file": "058.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/58.png",
+      "sha256": "38830030e25115fb49ed9cd6b342afc6277c3b57cf8d51788414cbd4618e06b4",
+      "bytes": 1762,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 59,
+      "file": "059.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/59.png",
+      "sha256": "fd66fff54b0a310b1ee2888e8596711eddcbb56dbc4d9a692aa88f98bf5b75d8",
+      "bytes": 1574,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 60,
+      "file": "060.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/60.png",
+      "sha256": "8f40dc95a5f6e9edfe88313fe64a538b47ebb941d34cc51cf67191dd38d63b10",
+      "bytes": 5915,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 61,
+      "file": "061.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/61.png",
+      "sha256": "84ea1100983dad146a30d1fddc44778c8e5c5163d0f2717965018473f6160359",
+      "bytes": 1527,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 62,
+      "file": "062.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/62.png",
+      "sha256": "7eb8ff1dfd6bdc520430c4adfdaeb6fee9e1526de91ca32975da822ab38a230b",
+      "bytes": 5386,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 63,
+      "file": "063.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/63.png",
+      "sha256": "09e5b340f81009f245a64837e69357e872a143b27e911dfe85500678720e18f4",
+      "bytes": 4029,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 64,
+      "file": "064.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/64.png",
+      "sha256": "aa715ee6a5fa7a8acb781629fe64a6ec0e4295e301f88d56764c91ad5d29ca2f",
+      "bytes": 5137,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 65,
+      "file": "065.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/65.png",
+      "sha256": "59b9c0bef1e72bebac3e9d0da22ac7ca836e995b99c41e7f1a8354b13d234679",
+      "bytes": 4844,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 66,
+      "file": "066.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/66.png",
+      "sha256": "a09c823b55205db3608d6496c563afb0d9a666b5dbfff9ffd4f8b17de80100e7",
+      "bytes": 5709,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 67,
+      "file": "067.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/67.png",
+      "sha256": "9a4fb37d814022ecde022f4246d1981b3e9fbaff541ccc38279b3e3a55171e98",
+      "bytes": 5110,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 68,
+      "file": "068.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/68.png",
+      "sha256": "f01a91ed2a43f33c1bd745d6f6df6a8ba03ee5f0f462f3feb50803925c7caccd",
+      "bytes": 5853,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 69,
+      "file": "069.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/69.png",
+      "sha256": "81dcf279ff661b07b883f513be62a3b8116f2355320bb9a93721e0b367bd6ccd",
+      "bytes": 872,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 70,
+      "file": "070.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/70.png",
+      "sha256": "3dffd8e853bfbcfc217cd69f212d29dd9bd5c31f98d58d7a7300f6a2aba72d90",
+      "bytes": 5171,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 71,
+      "file": "071.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/71.png",
+      "sha256": "94590425c7b6e59585588f1246c9ba75ef433e4c34d019724d475ba6bec9a09c",
+      "bytes": 1008,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 72,
+      "file": "072.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/72.png",
+      "sha256": "273d4cff458dc9a7d0b6e525f0abd30bdcefbd1bc0911101db25fa647fb1aad3",
+      "bytes": 1396,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 73,
+      "file": "073.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/73.png",
+      "sha256": "e446bb2516c0a23bf73661b6bb87d8c84832c8ff4080e89a930731fea7951be6",
+      "bytes": 1584,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 74,
+      "file": "074.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/74.png",
+      "sha256": "b0d5c50cfe6f1ace51b38cd3ea7a64a8d0a359a6a32a9876b00fbfa83a1ac9ea",
+      "bytes": 5693,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 75,
+      "file": "075.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/75.png",
+      "sha256": "47389834464f6fdd3a123425025649add31967a07cba510d199e1171a271d935",
+      "bytes": 5920,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 76,
+      "file": "076.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/76.png",
+      "sha256": "89c3d0ab020aaf538994262572f27cf2df8bf4b54ecf0f947f549cbc782bb5b9",
+      "bytes": 6637,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 77,
+      "file": "077.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/77.png",
+      "sha256": "37ae5ec08d2582313dc817b902fd3858b0e7ad77601c2416838c46468678a43c",
+      "bytes": 6041,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 78,
+      "file": "078.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/78.png",
+      "sha256": "e529a46bd9c5c90f9de07afe0a5793f45eddd3b0cde07df94581ce0d167e07a6",
+      "bytes": 5018,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 79,
+      "file": "079.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/79.png",
+      "sha256": "64fe98a8ccb18b1630f3420f0292c01054eca63131824436ffe17f0a4b3ff0c4",
+      "bytes": 4448,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 80,
+      "file": "080.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/80.png",
+      "sha256": "07ddf3a5ba22395571372e1002c2cbe6e91bc690ac66389dea5acb070fcfeda5",
+      "bytes": 4316,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 81,
+      "file": "081.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/81.png",
+      "sha256": "aeb8626515842621f2f9d82a43816d38682c9ac5cbee1120a3fc87aee8857a68",
+      "bytes": 6325,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 82,
+      "file": "082.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/82.png",
+      "sha256": "e9ff066387bcbffd922e3231925117d76e480bfd71b853b8efb7adc809b81b5d",
+      "bytes": 6266,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 83,
+      "file": "083.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/83.png",
+      "sha256": "0ae5f316c35a000a8cc7fd11f19215cbc97a09ad8a9ab7a90d4617138e676099",
+      "bytes": 5964,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 84,
+      "file": "084.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/84.png",
+      "sha256": "a4c3a7b40fed82cbdaa6c208e45a81b8439a1631a7b3d85310934182b55c17e4",
+      "bytes": 5399,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 85,
+      "file": "085.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/85.png",
+      "sha256": "2829fdbef668c1fe07dc560f68fd4271c81b50eb71ee138acbc90eaa5770940f",
+      "bytes": 6776,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 86,
+      "file": "086.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/86.png",
+      "sha256": "25191d3b1ac38d9fb094c6a1c732eff925597617ee5bb20a8be0efba5655ec3c",
+      "bytes": 1434,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 87,
+      "file": "087.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/87.png",
+      "sha256": "33df4fa2de2322d1c7b857418696f72f35ac32fbbc62118261437ae074173c45",
+      "bytes": 1481,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 88,
+      "file": "088.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/88.png",
+      "sha256": "3acbbfa56e345635bfbac8c932887e5b0b95030322671c0abf9d277bfe0b96ae",
+      "bytes": 1327,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 89,
+      "file": "089.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/89.png",
+      "sha256": "fc42db3d75c0aab61677e6c6497acc30ddd21b34a211d4d67c49577e138652c0",
+      "bytes": 6862,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 90,
+      "file": "090.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/90.png",
+      "sha256": "131dcb736ff9526aeafd09facfb6bff813995b47f904de7625dc55fdc6d3c1bf",
+      "bytes": 1758,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 91,
+      "file": "091.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/91.png",
+      "sha256": "65aaf4034aa079206b8f46d24aaf5a6fba84180a85b605fbde4908068e277bca",
+      "bytes": 1550,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 92,
+      "file": "092.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/92.png",
+      "sha256": "24101efaa5989dd0b6de432481415f334eec2a1d1e0bfb73342dafdb2b7b1abe",
+      "bytes": 4273,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 93,
+      "file": "093.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/93.png",
+      "sha256": "3eabd30645f6d6b3ca74e5872e7eebdf01200553f7fb317e621565d21d302601",
+      "bytes": 4563,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 94,
+      "file": "094.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/94.png",
+      "sha256": "2801b92a1ce1b5f104158740ee0d0c80525495d8e101ba548fc0c894be179ece",
+      "bytes": 1700,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 95,
+      "file": "095.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/95.png",
+      "sha256": "67669ca4ae66a7a1e81305cc8def59fcab867d4339ca5bae90117d6f5af94a95",
+      "bytes": 4137,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 96,
+      "file": "096.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/96.png",
+      "sha256": "8ce2f68a981d3b3c3857155c6d9a64f9703b390cffe4ada84fc023790b432691",
+      "bytes": 1725,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 97,
+      "file": "097.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/97.png",
+      "sha256": "8503b7e57f72444ef63fba815c07633031ec06c089b799ea0f8aa7b67ab1c836",
+      "bytes": 1838,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 98,
+      "file": "098.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/98.png",
+      "sha256": "02a5f36813983e17bfb2ccfea935d548bb3cd405689f6dbe9c9fb50439914fba",
+      "bytes": 1741,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 99,
+      "file": "099.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/99.png",
+      "sha256": "15cefef4f41830c9bb483a9cc20e133c25333d4d8fd3b385b472a16871912455",
+      "bytes": 1732,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 100,
+      "file": "100.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/100.png",
+      "sha256": "2225b3ab97eaf897ab7f6bf98fa5e66cb3dd8f2477009f96c927e1d2ab284078",
+      "bytes": 1940,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 101,
+      "file": "101.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/101.png",
+      "sha256": "0f4cc87a65d3b1652ec8a6f9c4ed2b1373e7b12d8f9fd3450f9623596254e200",
+      "bytes": 1787,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 102,
+      "file": "102.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/102.png",
+      "sha256": "1e16fd340118cb36670a8f4ba8cda35ff0d3bc2a023b8025753b529d427755ba",
+      "bytes": 1949,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 103,
+      "file": "103.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/103.png",
+      "sha256": "9d095e6e2596a59428aa4dafa4c9cc410a1466db80e37963460d5ddd6d1a1f57",
+      "bytes": 1642,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 104,
+      "file": "104.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/qqemoji/104.png",
+      "sha256": "8291dbb1d961989284d6a41b15f3893dce319aa3eb1a2f5f0d32dc368edf56c9",
+      "bytes": 1756,
+      "width": 48,
+      "height": 48
+    },
+    {
+      "index": 105,
+      "file": "105.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_02.png",
+      "sha256": "9cf99423fb64f5cbca26fd4a08df6cc7a73894906a539c24f827e4217bf53af0",
+      "bytes": 6061,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 106,
+      "file": "106.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_04.png",
+      "sha256": "2116e692c9acbcd85975e850d7e07d783d01af1770674ee908c036d17c4a278f",
+      "bytes": 6338,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 107,
+      "file": "107.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_05.png",
+      "sha256": "28f3a0d363c1046753c476b0f008cc00604930d1b2e84052e7bd67bcec7ea2d7",
+      "bytes": 6365,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 108,
+      "file": "108.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_06.png",
+      "sha256": "93c3d05ac9d8a4ee7d2468148ccbefdf953d925d08d5c6dc05e081d78584bc2c",
+      "bytes": 6162,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 109,
+      "file": "109.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_07.png",
+      "sha256": "e201d8492fab124667209a7f3b4f91bdf7a825e7b0d05a64a7605e624f6a4dfd",
+      "bytes": 1678,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "index": 110,
+      "file": "110.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_09.png",
+      "sha256": "75fe87462113bb271811a57ca64f2c59c576b0b44b996629fa4516808373e717",
+      "bytes": 3199,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 111,
+      "file": "111.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_10.png",
+      "sha256": "55e526ae2d1e8c674ae7282c845ee62f02ca0fa136e546fa2cc064d6641ed4d5",
+      "bytes": 1352,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "index": 112,
+      "file": "112.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_11.png",
+      "sha256": "a6bc3d2b979ccd5710481ffa4a22a00cbf7e94451a5eef4d2d1503c5858b8068",
+      "bytes": 6523,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 113,
+      "file": "113.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/smiley_17b.png",
+      "sha256": "ad1ca97758cb3924a2c7fdacc91273d8c36540b5a2aa4396d7faa7f569f8c44c",
+      "bytes": 5986,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 114,
+      "file": "114.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/smiley_83b.png",
+      "sha256": "0ae5f316c35a000a8cc7fd11f19215cbc97a09ad8a9ab7a90d4617138e676099",
+      "bytes": 5964,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 115,
+      "file": "115.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_14.png",
+      "sha256": "f6335ae01a5d7f8cc761aff9ea17119c27b2078c954ad15c05591b315ce52d49",
+      "bytes": 1367,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "index": 116,
+      "file": "116.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_15.png",
+      "sha256": "58c94555fa35ca40824bff0f717204265d81ac58b7367ca1b0bc3d679c02f934",
+      "bytes": 4750,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 117,
+      "file": "117.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/smiley_39b.png",
+      "sha256": "4d7da783a5047a0010d4d46158887f0b8c076bd18b002cc7ace9a449a5f27c43",
+      "bytes": 6036,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 118,
+      "file": "118.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_12.png",
+      "sha256": "efe09ed7806420657b3ea6658520231d941a7504d8e5f931c96246411cbd0d8a",
+      "bytes": 5821,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 119,
+      "file": "119.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_16.png",
+      "sha256": "f43fee5cb91c642ffdf9d010a5817946da86d0ec1a34a74c0f5bd7081b30d228",
+      "bytes": 5351,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 120,
+      "file": "120.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/2_17.png",
+      "sha256": "171915c6942a32643fedd0f7ddb24ec4b0054e54d867814a1a870663e94a4dd1",
+      "bytes": 1924,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "index": 121,
+      "file": "121.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Watermelon.png",
+      "sha256": "a2a158de2dfd705781f1bb28589e94bef9fa323b9eecede99b31b96f69d6745b",
+      "bytes": 5850,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 122,
+      "file": "122.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Addoil.png",
+      "sha256": "77c81f5b4e18e32e9d1e65b2e58c3de7a14088d06452ece05e6e91fb39e351c6",
+      "bytes": 6459,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 123,
+      "file": "123.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Sweat.png",
+      "sha256": "be95535c47bcb589cdbef045b2b35b1565d4288c85cbd53fd2f747f677d55ab4",
+      "bytes": 5498,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 124,
+      "file": "124.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Shocked%21.png",
+      "sha256": "a8355bf96b4f8bf9e4770967f30acb2a98d7c0fd68bb75276664a3fb452b1ec7",
+      "bytes": 5881,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 125,
+      "file": "125.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Cold.png",
+      "sha256": "787be53032b9ab4efab4dd110331c3f3a318b1ba9d56c7cafcaa4f3537f8d3d3",
+      "bytes": 5395,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 126,
+      "file": "126.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Social.png",
+      "sha256": "a5f5902a286caec8d0946d41daad930d308b8800cfec030d8c906871d4849082",
+      "bytes": 6429,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 127,
+      "file": "127.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Yellowdog.png",
+      "sha256": "7825a175f08e465b0b6b3084bd36688cafe2bb1d19e9da29ea5a3afd1d643401",
+      "bytes": 5690,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 128,
+      "file": "128.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/NoProb.png",
+      "sha256": "a9fffc6439a131e148110a9b38ae3ae9356eb132c913b7fe560f64c4fca1d2a1",
+      "bytes": 6479,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 129,
+      "file": "129.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Slap.png",
+      "sha256": "560c8d1fa28f1b87d1c821b239ed1aec1099263b31cd7465a2678a944b8f23ab",
+      "bytes": 5915,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 130,
+      "file": "130.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Wow%21.png",
+      "sha256": "74cdcc27d2e8680dd4cd81be2e1900d86710e567a8ffd5c842b0430275d3a8b3",
+      "bytes": 6230,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 131,
+      "file": "131.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/KeepFighting.png",
+      "sha256": "489f10f274aa273cf9e8a9c1230a842be8fe6de2c5cb2aa9a302cd8c1033f7e8",
+      "bytes": 3123,
+      "width": 64,
+      "height": 64
+    },
+    {
+      "index": 132,
+      "file": "132.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Boring.png",
+      "sha256": "ecb744e2c6cc80b713c0f8338946457719b71a9911a30cd03d14829ef48bd340",
+      "bytes": 5106,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 133,
+      "file": "133.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/666.png",
+      "sha256": "281fb9b6c0d061dcfcd0ac817ce3317dca37a5cb8e86290f45b273f3e8d594dd",
+      "bytes": 6623,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 134,
+      "file": "134.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/LetMeSee.png",
+      "sha256": "cee96a9fd06db4d5a815ebec5a403ad1b76c0a9fb6c39107e37c188d547e3f2d",
+      "bytes": 6692,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 135,
+      "file": "135.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Sigh.png",
+      "sha256": "712846f338d4964e96e46f55d3ffe391c5b9320998ba8bfdc5cac30ab96cf3d0",
+      "bytes": 5841,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 136,
+      "file": "136.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Hurt.png",
+      "sha256": "4edf4f58a1beecba96a56317bdefe8259b11b7e0b6e31a0bbefd361486743bae",
+      "bytes": 5438,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 137,
+      "file": "137.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Broken.png",
+      "sha256": "3fb9780498e9f37420762f7117ead2555ba95288b5d2c8d228f6092b4edeca49",
+      "bytes": 6395,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 138,
+      "file": "138.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Flushed.png",
+      "sha256": "9ecb5c1cd7b4f3bfd2655ff30e3a991d1288f236e0f22dd4b94a01229144222a",
+      "bytes": 5935,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 139,
+      "file": "139.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Happy.png",
+      "sha256": "ab25a28c2082c5da68c26304b195a7cf995e573036d02cf6900125e4f6765ce5",
+      "bytes": 5911,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 140,
+      "file": "140.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Lol.png",
+      "sha256": "a3d2342d88ee62786f85a347a20fc2f3ba3b9dd1bbe909b74637edb392151b27",
+      "bytes": 6073,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 141,
+      "file": "141.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Fireworks.png",
+      "sha256": "61568e1e591658da90b95166ad43f31089fb791de78d0100b0ba6f1ad6ede0b8",
+      "bytes": 6371,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 142,
+      "file": "142.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Gift.png",
+      "sha256": "37ae5ec08d2582313dc817b902fd3858b0e7ad77601c2416838c46468678a43c",
+      "bytes": 6041,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 143,
+      "file": "143.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Party.png",
+      "sha256": "2d9e8f8af2faa17b00efdde4ded227a56f69c3345678740ce587b9de6e4b658d",
+      "bytes": 5048,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 144,
+      "file": "144.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Terror.png",
+      "sha256": "7af18313ce2a0ba89dcf3017abd7108629f78802bf89f38247625d6230feb0c3",
+      "bytes": 5653,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 145,
+      "file": "145.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Duh.png",
+      "sha256": "6220ee7cc9a2a7d73cc06a47f6c961cfd5b92f37623221c3976f2954b4752ba0",
+      "bytes": 5733,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 146,
+      "file": "146.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Let%20Down.png",
+      "sha256": "87e0479bbef816ffee3a46a155dee580d9ecb1095a2ba96c0a75e38118a11005",
+      "bytes": 5723,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 147,
+      "file": "147.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Sick.png",
+      "sha256": "cd7aadb320d5ad40179cbcd839bf4b2bfdd0d5f869a2cf4be03a41bee0b72a85",
+      "bytes": 5904,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 148,
+      "file": "148.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Worship.png",
+      "sha256": "58cd6a1dd5acf66390d6b963400e20b2a8550516b0d8c5c1f88da463090b8ca4",
+      "bytes": 4707,
+      "width": 128,
+      "height": 128
+    },
+    {
+      "index": 149,
+      "file": "149.png",
+      "source": "https://koishi.js.org/QFace/assets/wechat_emoji/newemoji/Firecracker.png",
+      "sha256": "355316876fd335d1a0dd2be36f7ca19d86eff1baf95999a83394e6e08845042d",
+      "bytes": 4552,
+      "width": 128,
+      "height": 128
+    }
+  ]
+}

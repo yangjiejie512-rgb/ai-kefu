@@ -1,0 +1,7 @@
+.image-viewer .image-viewer-scroll{position:relative;overflow:hidden;cursor:grab;user-select:none;touch-action:none;overscroll-behavior:contain}
+.image-viewer .image-viewer-scroll[data-dragging=true]{cursor:grabbing}
+.image-viewer .image-viewer-canvas{position:relative;display:block;width:100%;height:100%;min-width:0;min-height:0}
+.image-viewer .image-viewer-canvas>img{position:absolute;left:0;top:0;display:block;margin:0;user-select:none;pointer-events:none}
+.image-viewer .image-viewer-scroll[data-dragging=true] .image-viewer-canvas>img{will-change:transform}
+.image-viewer .image-viewer-error{position:absolute;inset:0;display:grid;place-items:center;margin:0;padding:24px;text-align:center}
+@media(prefers-reduced-motion:reduce){.image-viewer .image-viewer-scroll[data-dragging=true] .image-viewer-canvas>img{will-change:auto}}

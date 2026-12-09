@@ -1,0 +1,12 @@
+[Unit]
+Description=Daily disk-threshold and expired-chat check at 05:00 China time
+
+[Timer]
+OnCalendar=*-*-* 05:00:00 Asia/Shanghai
+# Enabling this timer never immediately executes a missed destructive run.
+Persistent=false
+AccuracySec=1min
+Unit=ai-kefu-chat-retention.service
+
+[Install]
+WantedBy=timers.target

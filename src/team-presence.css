@@ -1,0 +1,11 @@
+.team-presence{border:1px solid #e9dfef;border-radius:10px;background:#fff;margin:12px 0 18px;color:#755b83}
+.team-presence>summary{display:flex;align-items:center;gap:8px;padding:11px 15px;cursor:pointer;font-size:12px}
+.team-presence>summary>span{margin-left:auto;color:#9a83a6;font-size:11px}
+.team-presence-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(235px,1fr));gap:8px;padding:0 12px 10px;max-height:210px;overflow:auto}
+.team-presence-list article{display:flex;align-items:center;gap:10px;border-radius:7px;background:#faf8fc;padding:10px 12px;font-size:12px}
+.team-presence-list i{height:8px;width:8px;border-radius:50%;flex-shrink:0;background:#c3b6cb}
+.team-presence-list i.online{background:#64a584;box-shadow:0 0 0 3px #eff8f3}
+.team-presence-list article>span{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.team-presence-list small{font-size:10px;color:#9d8aa8}
+.team-presence-list .team-person-state{margin-left:auto;white-space:nowrap;color:#7c6b87;font-size:11px;text-align:right}
+.team-presence>p{font-size:10px;line-height:1.7;margin:0 15px 12px;color:#9d8aa8}

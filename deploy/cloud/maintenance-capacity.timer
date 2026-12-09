@@ -1,0 +1,11 @@
+[Unit]
+Description=Check AI support capacity every five minutes
+
+[Timer]
+OnBootSec=2min
+OnUnitActiveSec=5min
+AccuracySec=15s
+Unit=ai-kefu-maintenance-capacity.service
+
+[Install]
+WantedBy=timers.target

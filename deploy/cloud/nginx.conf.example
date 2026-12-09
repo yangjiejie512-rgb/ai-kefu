@@ -1,0 +1,63 @@
+# Install inside nginx's http{} via sites-enabled/conf.d, after replacing hostname.
+# Certificate files must already exist. First obtain/renew the certificate with
+# your provider's DNS challenge or an approved ACME procedure.
+upstream ai_kefu_backend {
+    server 127.0.0.1:4317;
+    keepalive 16;
+}
+
+server {
+    listen 80;
+    server_name support.example.com;
+    return 308 https://support.example.com$request_uri;
+}
+
+server {
+    listen 443 ssl;
+    server_name support.example.com;
+
+    ssl_certificate /etc/letsencrypt/live/support.example.com/fullchain.pem;
+    ssl_certificate_key /etc/letsencrypt/live/support.example.com/privkey.pem;
+    ssl_protocols TLSv1.2 TLSv1.3;
+    ssl_session_cache shared:AIKEFU_TLS:10m;
+    ssl_session_timeout 1d;
+
+    # 200 MiB binary files and their base64 JSON representation fit this ceiling.
+    # Application and platform limits still apply; this does not increase them.
+    client_max_body_size 280m;
+    client_body_timeout 300s;
+    send_timeout 300s;
+    keepalive_timeout 65s;
+
+    # Disable normal access logs; never log bodies, credentials or API tokens.
+    # Protect the remaining server error log with administrator-only access.
+    access_log off;
+    error_log /var/log/nginx/ai-kefu-error.log warn;
+
+    add_header Strict-Transport-Security "max-age=31536000" always;
+    add_header X-Content-Type-Options nosniff always;
+
+    # Keep encrypted relay queues and maintenance endpoints private.
+    location ^~ /relay/ { return 404; }
+    location = /health { return 404; }
+    location = /wechat/callback { return 404; }
+
+    # Enable the optional callback only after ai-kefu-wechat is configured and
+    # tested. Replace the previous /wechat/callback location with the stanza
+    # from nginx-wechat-callback.conf.example. Never proxy the whole port 4318.
+
+    location / {
+        proxy_pass http://ai_kefu_backend;
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_set_header Host support.example.com;
+        proxy_set_header X-Forwarded-Proto https;
+        proxy_set_header X-Forwarded-Host support.example.com;
+        proxy_set_header X-Forwarded-For $remote_addr;
+        proxy_connect_timeout 10s;
+        proxy_read_timeout 300s;
+        proxy_send_timeout 300s;
+        proxy_request_buffering on;
+        proxy_buffering off;
+    }
+}

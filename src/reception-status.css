@@ -1,0 +1,24 @@
+.agent-presence .agent-status-picker{display:flex;align-items:center;gap:6px;margin-left:auto;flex:0 0 auto;min-width:0}
+.agent-presence .agent-status-select{width:84px;min-width:80px;min-height:32px;padding:5px 8px;border:1px solid #d5dfdc;border-radius:6px;background:#fff;color:#315e50;font-size:var(--ui-text-sm,14px);line-height:1.5;cursor:pointer}
+.agent-presence .agent-status-select:disabled{cursor:wait;opacity:.65}
+.reception-status-dot{display:inline-block;width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#a4afb6}
+.reception-status-dot.online{background:#438568}
+.reception-status-dot.away{background:#bd8b39}
+.workspace-statusbar .agent-presence.reception-away{background:#fffcf5;border-color:#e4d8b7}
+.workspace-statusbar .agent-presence.reception-offline{background:#f5f7f8;border-color:#dce2e6}
+.agent-presence.reception-away .agent-status-select{color:#916625;border-color:#dec998}
+.agent-presence.reception-offline .agent-status-select{color:#687780;border-color:#d7dfe3}
+.team-presence>summary>.team-presence-counts{display:flex;align-items:center;gap:5px;flex-wrap:wrap;justify-content:flex-end;font-size:var(--ui-text-xs,12px);line-height:1.5}
+.team-presence-counts b{font:inherit;white-space:nowrap}
+.team-presence-counts b.away{color:#9b722d}
+.team-presence .team-presence-list i.away{background:#bd8b39;box-shadow:none}
+.team-presence .team-presence-list i.offline{background:#a4afb6;box-shadow:none}
+.team-presence-list .team-person-state.reception-away{color:#956b28}
+.team-presence-list .team-person-state.reception-offline{color:#76828b}
+.team-presence-list .team-person-state small{display:block;font-size:var(--ui-text-xs,12px);max-width:160px;white-space:normal;line-height:1.6}
+.assignment-owner .assignment-reception-state{display:inline-flex;align-items:center;gap:5px;margin-left:8px;font-size:var(--ui-text-xs,12px);font-weight:400;color:#73818b;white-space:nowrap}
+.assignment-owner .assignment-reception-state.away{color:#9a712e}
+.assignment-target-preview .assignment-target-state{font-size:var(--ui-text-xs,12px);color:#7b888e;white-space:nowrap}
+.assignment-target-preview .assignment-target-state.away{color:#9a712e}
+.assignment-target-preview{flex-wrap:wrap}
+@media(max-width:600px){.agent-presence .agent-status-select{min-width:80px}.team-presence>summary>.team-presence-counts{gap:4px}.team-presence-list .team-person-state small{max-width:120px}}

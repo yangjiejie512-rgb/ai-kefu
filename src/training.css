@@ -1,0 +1,42 @@
+.training-workspace{display:grid;gap:20px}
+.training-note{font-size:12px;line-height:1.9;color:#8e7d9e;margin:12px 0 18px}
+.training-form{max-width:800px}
+.training-form input[type=file]{padding:12px;background:#faf8fc}
+.training-counts{display:flex;gap:36px;margin:24px 0}
+.training-counts strong{display:block;font-size:27px;color:#795696}
+.training-counts span{font-size:12px;color:#9985a8}
+.training-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:14px 0}
+.training-actions label{display:flex;align-items:center;gap:8px;font-size:12px}
+.training-actions input[type=checkbox],.training-sample-heading input[type=checkbox]{width:16px;height:16px;flex-shrink:0}
+.training-success,.training-error{white-space:pre-wrap;padding:14px 18px;border-radius:10px;font-size:12px;line-height:1.8}
+.training-success{background:#f1faf5;color:#4d806a;border:1px solid #d3e8dd}
+.training-error{background:#fff6f6;color:#aa596a;border:1px solid #edccd5}
+.training-filters{display:grid;grid-template-columns:minmax(180px,1fr) 140px minmax(150px,220px);gap:12px;margin-bottom:20px}
+.training-samples{display:grid;gap:15px}
+.training-sample{padding:20px;border:1px solid var(--line);border-radius:10px}
+.training-sample-heading{display:flex;gap:14px;align-items:flex-start;justify-content:space-between}
+.training-sample-heading label{display:flex;align-items:flex-start;gap:10px;min-width:0}
+.training-sample-heading strong{font-size:13px;line-height:1.8;white-space:pre-wrap;overflow-wrap:anywhere}
+.training-answer{white-space:pre-wrap;font-size:12px;line-height:1.9;margin:16px 0;color:#7e6c90;overflow-wrap:anywhere}
+.training-sample-scope{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:11px;color:#a391b2}
+.training-sample-scope strong{color:#ad8557;font-weight:500}
+.training-sample details{margin-top:15px;font-size:11px;line-height:1.8;white-space:pre-wrap;color:#8d7d9c}
+.training-sample summary{cursor:pointer;color:#8a6ba0}
+.training-pagination{display:flex;align-items:center;justify-content:flex-end;gap:15px;margin-top:25px;font-size:12px}
+.training-editor{width:min(780px,calc(100% - 32px))}
+.training-test-reply{white-space:pre-wrap;padding:16px;background:#f5effb;border-radius:10px;margin:15px 0}
+.channel-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.channel-card{padding:20px;border:1px solid var(--line);border-radius:12px}
+.channel-card h3{font-size:15px;color:#795991}
+.channel-card>p{font-size:12px;line-height:1.9;color:#9c89ac;min-height:68px;margin:12px 0}
+.channel-links{display:flex;gap:18px;font-size:12px;margin-top:20px}
+.channel-links a{color:#8c67a7}
+.channel-account{display:grid;gap:5px;padding-top:16px;border-top:1px solid var(--line);margin-top:18px}
+.channel-account strong{font-size:12px}.channel-account small,.channel-account span{font-size:11px;color:#9e8aad}
+@media(max-width:720px){.training-filters{grid-template-columns:1fr}.training-sample{padding:14px}.training-counts{gap:28px}.training-form .form-grid{grid-template-columns:1fr}.training-sample-heading{flex-wrap:wrap}}
+.wechat-setup details{margin:24px 0;border:1px solid var(--line,#e5e7eb);padding:16px;border-radius:12px}.wechat-setup summary{cursor:pointer;font-weight:600}.wechat-copy>div{display:flex;gap:8px}.wechat-copy input{min-width:0;flex:1}.wechat-connection-status{display:flex;gap:12px 22px;flex-wrap:wrap;padding:16px;background:#f7f6fb;border-radius:12px;margin:16px 0;font-size:13px}.wechat-actions{display:flex;gap:10px;flex-wrap:wrap}.wechat-enable{margin-top:22px;padding:18px;border:1px solid #e8d7b4;border-radius:12px;background:#fffcf5;font-size:13px;line-height:1.8}.wechat-enable label{display:flex;gap:8px;align-items:flex-start;margin:12px 0}.wechat-enable input{margin-top:6px}.wechat-setup .field input{max-width:100%}
+.delivery-state{display:block;margin-top:8px;font-size:11px;opacity:.8}.delivery-state.failed{color:#b42318;opacity:1;font-weight:600}
+.training-mode-tabs{display:flex;gap:6px;padding:5px;margin-bottom:18px;border:1px solid #dce5e1;border-radius:10px;background:#f0f4f2;width:fit-content;}
+.training-mode-tabs button{border:0;border-radius:7px;padding:10px 20px;background:transparent;color:#5b6b64;cursor:pointer;font:inherit;font-weight:600;}
+.training-mode-tabs button.selected{color:#254b3d;background:#fff;box-shadow:0 1px 4px #183f2b14;}
+.training-mode-tabs button:disabled{cursor:not-allowed;opacity:.55;}

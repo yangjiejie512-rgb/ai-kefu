@@ -1,0 +1,15 @@
+[Unit]
+Description=AI support filesystem capacity receipt
+
+[Service]
+Type=oneshot
+User=root
+Group=root
+UMask=0077
+ExecStart=/usr/bin/python3 /opt/ai-kefu/current/deploy/cloud/maintenance-runner.py --mode capacity
+TimeoutStartSec=30
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/lib/ai-kefu-maintenance

@@ -1,0 +1,59 @@
+/* Keep the timeline as the largest part of the reception window. */
+.chat-workspace-shell.expanded{inset:4px;padding:8px;border-radius:9px}
+.chat-workspace-shell.expanded>.chat-workspace-tools{padding-bottom:7px;gap:8px}
+.chat-workspace-shell .chat-workspace-tools>div{gap:6px}
+.chat-workspace-shell .chat-workspace-tools .button{min-height:30px;padding:5px 9px;font-size:var(--ui-text-xs)}
+.chat-workspace-shell .reading-handoff-button{color:#9e4f22;border-color:#e6ccb9;background:#fff6ee}
+.chat-workspace-shell .chat-header,.chat-workspace-shell.expanded .chat-header{padding:8px 14px;gap:9px;align-items:center}
+.chat-workspace-shell .chat-header .buyer-avatar{width:34px;height:34px;flex-basis:34px}
+.chat-workspace-shell .chat-customer-heading>small{margin-top:2px}
+.chat-workspace-shell .chat-customer-heading small{line-height:1.4}
+.chat-workspace-shell .conversation-details>summary{padding:5px 14px;min-height:32px}
+.chat-workspace-shell .chat-log{padding:13px 42px 10px}
+.chat-workspace-shell .chat-message{position:relative;margin-bottom:12px}
+.chat-workspace-shell .message-author{min-height:18px;font-size:var(--ui-text-xs);margin-bottom:3px;align-items:center;flex-wrap:wrap;row-gap:0}
+.chat-workspace-shell .message-author>.buyer-avatar,.chat-workspace-shell .message-author>.agent-avatar{width:19px;height:19px;flex-basis:19px}
+.chat-workspace-shell .message-author strong{min-width:0;max-width:100%;overflow-wrap:anywhere}
+.chat-workspace-shell .message-author time{font-size:11px;max-width:100%;white-space:normal;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.chat-workspace-shell .buyer>.message-author{position:static;margin:0 0 3px}
+.chat-workspace-shell .buyer>.message-author>.buyer-avatar{position:absolute;left:-30px;top:0}
+.chat-workspace-shell .message-bubble{padding:7px 10px;line-height:1.55}
+.chat-workspace-shell .chat-message-actions{position:absolute;top:100%;left:0;z-index:5;margin:0;padding:4px 7px;background:#fff;border:1px solid #dbe4de;border-radius:5px;box-shadow:0 3px 9px #1f392b16;opacity:0;pointer-events:none;white-space:nowrap;transition:opacity .12s}
+.chat-workspace-shell .assistant .chat-message-actions{left:auto;right:0}
+.chat-workspace-shell .chat-message:hover>.chat-message-actions,.chat-workspace-shell .chat-message:focus-within>.chat-message-actions{opacity:1;pointer-events:auto}
+.chat-workspace-shell .chat-message-actions>button{font-size:var(--ui-text-xs);padding:0;min-height:19px}
+.chat-workspace-shell .message-meta{line-height:1.4;margin-top:3px}
+.chat-workspace-shell .system-message{margin:4px auto 8px;line-height:1.4}
+.chat-workspace-shell .delivery-state{margin-top:3px;font-size:11px;line-height:1.4}
+.chat-workspace-shell .buyer-media,.chat-workspace-shell .chat-uploaded-images{margin:0}
+.chat-workspace-shell .buyer-media .chat-image-open img,.chat-workspace-shell .chat-uploaded-image:not(.compact) img,.chat-workspace-shell .reply-image img{max-height:170px;max-width:min(230px,100%);object-fit:contain}
+.chat-workspace-shell .buyer-media video,.chat-workspace-shell .chat-file video{max-height:170px}
+.chat-workspace-shell .chat-image-open>span{font-size:10px;padding:3px 5px}
+.chat-workspace-shell .received-card{padding:10px;margin:0;gap:5px}
+.chat-workspace-shell .received-card.received-product-card{width:430px;max-width:100%;padding:10px;gap:8px}
+.chat-workspace-shell .received-product-overview{grid-template-columns:86px minmax(0,1fr);gap:10px}
+.chat-workspace-shell .received-product-photo-open>img{height:105px;object-fit:contain}
+.chat-workspace-shell .received-product-photo-empty{min-height:105px;padding:7px;gap:5px}
+.chat-workspace-shell .received-card-information{gap:3px}
+.chat-workspace-shell .received-card-information>strong{font-size:var(--ui-text-sm);line-height:1.5}
+.chat-workspace-shell .received-card-information>small{font-size:var(--ui-text-xs);line-height:1.4}
+.chat-workspace-shell .received-card.received-product-card .received-card-actions{padding-top:6px;gap:8px}
+.chat-workspace-shell .received-card-actions>a,.chat-workspace-shell .received-card-actions>button{padding:3px 5px;font-size:var(--ui-text-xs)}
+.chat-workspace-shell .remote-composer{padding:6px 12px 8px}
+.chat-workspace-shell .remote-composer>form{position:relative}
+.chat-workspace-shell .remote-composer textarea,.chat-workspace-shell.expanded .remote-composer textarea{min-height:56px;height:56px;max-height:150px;padding:5px 126px 5px 9px;line-height:1.5;margin-top:5px}
+.chat-workspace-shell .remote-composer .composer-footer{position:absolute;bottom:7px;right:7px;margin:0}
+.chat-workspace-shell .remote-composer .composer-footer>small{display:none}
+.chat-workspace-shell .remote-composer .composer-footer>.button{padding:5px 10px;min-width:100px;min-height:31px;font-size:var(--ui-text-sm)}
+.composer-restore{display:none}
+.chat-workspace-shell .chat-composer.composer-collapsed{padding:3px 12px;min-height:35px;max-height:none}
+.chat-workspace-shell .composer-collapsed>:not(.composer-restore){display:none}
+.chat-workspace-shell .composer-collapsed>.composer-restore{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:var(--ui-text-xs);color:var(--muted)}
+/* Floating reply tools extend above the composer. Its normal scrolling
+   container must not clip their visible content or intercept their clicks. */
+.chat-workspace-shell .chat-composer:has(.composer-tool-panel),.chat-workspace-shell.expanded .chat-composer:has(.composer-tool-panel){position:relative;z-index:8;overflow:visible}
+.chat-workspace-shell .composer-tool-panel{max-height:70vh;overflow-y:auto;overscroll-behavior:contain;box-sizing:border-box}
+.chat-workspace-shell .composer-tool-panel.product-catalog-panel{max-width:min(calc(100vw - 36px),100%)}
+.chat-workspace-shell .composer-restore .button{font-size:var(--ui-text-xs);padding:3px 8px;min-height:28px}
+@media(hover:none){.chat-workspace-shell .chat-message-actions{position:static;opacity:1;pointer-events:auto;background:transparent;border:0;box-shadow:none;padding:2px 0}.chat-workspace-shell .assistant .chat-message-actions{align-self:flex-end}}
+@media(max-width:760px){.chat-workspace-tools small,.reading-test-button{display:none!important}.chat-workspace-shell.expanded{inset:0;padding:5px;border-radius:0}.chat-workspace-shell .chat-log{padding:12px 30px 10px 38px}.chat-workspace-shell .remote-composer textarea,.chat-workspace-shell.expanded .remote-composer textarea{padding-right:9px}.chat-workspace-shell .remote-composer .composer-footer{position:static;margin-top:4px;justify-content:flex-end}.chat-workspace-shell .remote-composer .composer-footer>.button{min-height:29px}.chat-workspace-shell .chat-workspace-tools{flex-wrap:wrap;gap:6px}.chat-workspace-shell .chat-workspace-tools>div:last-child{margin-left:auto}.chat-workspace-shell .chat-header,.chat-workspace-shell.expanded .chat-header{padding:7px 10px}.chat-workspace-shell .conversation-details>summary{padding:5px 10px}}

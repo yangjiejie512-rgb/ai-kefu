@@ -1,0 +1,33 @@
+[Unit]
+Description=AI customer support backend
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=120
+StartLimitBurst=10
+
+[Service]
+Type=simple
+User=ai-kefu
+Group=ai-kefu
+WorkingDirectory=/opt/ai-kefu/current
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/ai-kefu/ai-kefu.env
+ExecStartPre=/usr/bin/node /opt/ai-kefu/current/deploy/cloud/preflight.mjs
+ExecStart=/usr/bin/node /opt/ai-kefu/current/server/index.mjs
+Restart=on-failure
+RestartSec=5
+TimeoutStopSec=90
+KillSignal=SIGTERM
+UMask=0077
+StateDirectory=ai-kefu
+StateDirectoryMode=0700
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/var/lib/ai-kefu
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_UNIX AF_INET AF_INET6
+
+[Install]
+WantedBy=multi-user.target

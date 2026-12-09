@@ -1,0 +1,24 @@
+.knowledge-directory{margin-bottom:20px}
+.knowledge-directory-note{font-size:12px;line-height:1.9;color:#927e9f;margin:10px 0 18px}
+.knowledge-directory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.knowledge-directory-card{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding:22px;text-align:left;border:1px solid var(--line);border-radius:10px;background:#fdfbff;min-width:0}
+.knowledge-directory-card:hover{background:#f4eef9;border-color:#c8b6d8}
+.knowledge-directory-card>svg{color:#9b7fb3}
+.knowledge-directory-card strong{font-size:15px;overflow-wrap:anywhere}
+.knowledge-directory-card small{font-size:11px;color:#9a84a9;overflow-wrap:anywhere;line-height:1.8}
+.knowledge-directory-card>span{font-size:12px}
+.knowledge-card-link{display:flex;align-items:center;gap:8px;color:#8865a3;margin-top:auto;padding-top:8px}
+.knowledge-breadcrumbs{display:flex;flex-wrap:wrap;align-items:center;gap:9px;font-size:12px;margin-bottom:20px;color:#9a85ab}
+.knowledge-breadcrumbs button{text-align:left;color:#9272aa}
+.knowledge-breadcrumbs strong{font-weight:500;color:#766281}
+.knowledge-directory-location{padding:18px 22px}
+.knowledge-location-row{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.knowledge-location-row h2{font-size:15px;margin:0}
+.knowledge-location-row p{font-size:12px;color:#a18bac;margin:8px 0 0}
+.knowledge-directory-workspace{display:grid;gap:20px}
+.knowledge-scope-badge{display:inline-flex;align-items:center;padding:4px 7px;border-radius:5px;background:#f2ebf8;color:#8c6aa4;font-size:10px;line-height:1.5;max-width:100%;overflow-wrap:anywhere}
+.knowledge-scope-badge.inherited{background:#f4f5f8;color:#7d879a}
+.knowledge-scope-fields{padding:14px;border:1px solid #e8deef;border-radius:9px;background:#fcfaff;margin-bottom:18px}
+.knowledge-scope-fields .knowledge-directory-note{margin-bottom:0}
+.knowledge-scope-fields .field{margin-bottom:10px}
+@media(max-width:720px){.knowledge-directory-grid{grid-template-columns:1fr}.knowledge-directory .panel-title{flex-wrap:wrap;align-items:flex-start}.knowledge-location-row{align-items:flex-start;flex-direction:column}.knowledge-breadcrumbs{line-height:1.9}}

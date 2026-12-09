@@ -1,0 +1,5 @@
+// Ordinary inbox compatibility for Chrome109; optional capabilities are guarded.
+if(!Array.prototype.findLast)Object.defineProperty(Array.prototype,'findLast',{value:function(test,thisArg){for(let i=this.length-1;i>=0;i--)if(test.call(thisArg,this[i],i,this))return this[i];},configurable:true,writable:true});
+if(!Array.prototype.findLastIndex)Object.defineProperty(Array.prototype,'findLastIndex',{value:function(test,thisArg){for(let i=this.length-1;i>=0;i--)if(test.call(thisArg,this[i],i,this))return i;return -1;},configurable:true,writable:true});
+if(typeof HTMLFormElement!=='undefined'&&!HTMLFormElement.prototype.requestSubmit)HTMLFormElement.prototype.requestSubmit=function(submitter){if(submitter)return submitter.click();const button=document.createElement('button');button.type='submit';button.hidden=true;this.appendChild(button);button.click();button.remove();};
+if(typeof HTMLDialogElement!=='undefined'&&!HTMLDialogElement.prototype.showModal)HTMLDialogElement.prototype.showModal=function(){this.setAttribute('open','');};
